@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shivendra Kumar Tiwari — Sanskrit Tutor & Astrologer</title>
+  <meta name="description" content="Sanskrit tuition for Classes 6-10 and astrology consultations by Shivendra Kumar Tiwari (B.A.(SHASTRI),M.A.(ACHARYA)IN VEDA AND JYOTISH,BED.). Call/WhatsApp: 8960104960." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0f172a;          /* slate-900 */
+      --panel: #111827e6;     /* gray-900/90 */
+      --text: #e5e7eb;        /* gray-200 */
+      --muted: #cbd5e1;       /* slate-300 */
+      --brand: #eab308;       /* amber-500 */
+      --accent: #ef4444;      /* red-500 */
+      --saffron: #ff7b00;     /* saffron hint */
+      --card: #111827;        
+      --ring: #f59e0b;        /* amber-400 */
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:radial-gradient(1200px 600px at 80% -10%, rgba(255,123,0,.15), transparent 60%), linear-gradient(180deg, #0b1024 0%, #0f172a 100%); color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:1100px;margin-inline:auto;padding:clamp(16px,3vw,28px)}
+    header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg, rgba(15,23,42,.9), rgba(15,23,42,.6));backdrop-filter: blur(8px); border-bottom:1px solid rgba(234,179,8,.25)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:42px;height:42px;border-radius:10px;background:conic-gradient(from 180deg at 50% 50%, var(--brand), #fbbf24, #fb923c, var(--brand)); box-shadow:0 0 24px rgba(234,179,8,.35)}
+    .brand h1{font-weight:800;letter-spacing:.3px;margin:0}
+    .brand small{display:block;color:var(--muted);opacity:.9}
+
+    .actions{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(234,179,8,.45);padding:10px 14px;border-radius:14px;background:rgba(17,24,39,.6); color:var(--text); font-weight:600; transition: all .2s ease;}
+    .btn:hover{transform:translateY(-1px); box-shadow:0 8px 24px -12px #000000aa, 0 0 0 3px rgba(245,158,11,.15)}
+    .btn.primary{background:linear-gradient(180deg, #f59e0b, #eab308); color:#0b1024; border-color:transparent}
+
+    /* Hero */
+    .hero{position:relative; isolation:isolate}
+    .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+    .hero-card{background:linear-gradient(180deg, rgba(17,24,39,.8), rgba(17,24,39,.6)); border:1px solid rgba(255,255,255,.08); border-radius:22px; padding:28px; box-shadow: 0 10px 40px -20px #000}
+    .kicker{color:#fde68a;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .title{font-size:clamp(28px, 4vw, 44px); line-height:1.05; margin:8px 0 10px; font-weight:800}
+    .title .dev{font-family:"Noto Serif Devanagari", serif; font-weight:700; color:#fff}
+    .subtitle{color:var(--muted);font-size:clamp(14px,1.6vw,18px)}
+    .hero-bullets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+    .chip{border:1px solid rgba(234,179,8,.35); padding:10px 12px; border-radius:12px; font-weight:600; background:rgba(17,24,39,.5)}
+
+    .hero-aside{display:grid;gap:14px}
+    .badge{display:inline-block;background:linear-gradient(90deg, rgba(255,123,0,.2), rgba(234,179,8,.2)); border:1px dashed rgba(234,179,8,.45); padding:8px 12px; border-radius:999px; color:#fde68a; font-weight:700; width:max-content}
+    .quote{font-family:"Noto Serif Devanagari", serif; font-size:clamp(18px,2.5vw,24px); background:linear-gradient(180deg, rgba(250,250,250,.08), rgba(250,250,250,.02)); padding:18px 18px; border-radius:18px; border:1px solid rgba(255,255,255,.08)}
+
+    /* Sections */
+    section{padding:48px 0}
+    .section-title{font-size:clamp(22px,3.2vw,32px); font-weight:800; margin:0 0 10px}
+    .section-sub{color:var(--muted); margin:0 0 22px}
+
+    .cards{display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px}
+    .card{background:var(--card); border:1px solid rgba(255,255,255,.08); border-radius:18px; padding:18px}
+    .card h3{margin:0 0 8px; font-size:18px}
+    .tick{margin:0;padding-left:18px}
+    .tick li{margin:8px 0}
+
+    /* Contact block */
+    .contact{display:grid; grid-template-columns:1.1fr .9fr; gap:20px}
+    .contact .panel{background:linear-gradient(180deg, rgba(17,24,39,.8), rgba(17,24,39,.6)); border:1px solid rgba(255,255,255,.08); border-radius:18px; padding:18px}
+    .field{display:grid; gap:6px; margin-bottom:12px}
+    .field input, .field textarea{background:#0b1229; border:1px solid rgba(255,255,255,.08); color:var(--text); padding:12px 12px; border-radius:12px}
+    .note{color:var(--muted); font-size:14px}
+
+    footer{border-top:1px solid rgba(234,179,8,.2); color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width: 880px){
+      .hero .wrap, .contact{grid-template-columns:1fr}
+      .hero-aside{order:-1}
+    }
+  </style>
+
+  <!-- SEO: LocalBusiness / Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shivendra Kumar Tiwari",
+    "jobTitle": "Sanskrit Tutor & Astrologer",
+    "telephone": "+91 8960104960",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Banaras Hindu University (BHU)"
+    },
+    "hasCredential": [
+      {"@type":"EducationalOccupationalCredential","credentialCategory":"B.A. (Sanskrit)"},
+      {"@type":"EducationalOccupationalCredential","credentialCategory":"B.Ed. (Sanskrit)"}
+    ],
+    "areaServed": "India",
+    "sameAs": ["https://wa.me/918960104960" ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Shivendra Kumar Tiwari</h1>
+          <small>B.A., B.Ed. — Sanskrit (BHU)</small>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="tel:+918960104960" aria-label="Call Shivendra">📞 Call</a>
+        <a class="btn primary" href="https://wa.me/918960104960" target="_blank" rel="noopener" aria-label="WhatsApp Shivendra">💬 WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="wrap">
+        <div class="hero-card">
+          <div class="kicker">Sanskrit Tuition • Classes 6–9</div>
+          <h2 class="title">Build a strong <span style="color:var(--brand)">Sanskrit</span> foundation with a qualified tutor.<br><span class="dev">संस्कृतम् सरलम्, सुन्दरम्, साध्यम्।</span></h2>
+          <p class="subtitle">Hello! I am <strong>Shivendra Kumar Tiwari</strong>, a Sanskrit tutor and astrologer. I completed <strong>B.A.</strong> and <strong>B.Ed. in Sanskrit</strong> from <strong>BHU</strong> and I teach students of <strong>Classes 6–9</strong>. Personalized lessons, clear grammar, and confident pronunciation.</p>
+          <div class="hero-bullets">
+            <div class="chip">📘 Grammar &amp; Translation</div>
+            <div class="chip">🗣️ Shloka Recitation &amp; Pronunciation</div>
+            <div class="chip">📝 Test &amp; Exam Preparation</div>
+            <div class="chip">💻 Online / Offline Classes</div>
+          </div>
+          <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn primary" href="https://wa.me/918960104960?text=Namaste%20Sir!%20I%20am%20interested%20in%20Sanskrit%20tuition%20(Classes%206-9)." target="_blank" rel="noopener">Book a Free Trial</a>
+            <a class="btn" href="#contact">Contact</a>
+          </div>
+        </div>
+        <div class="hero-aside">
+          <span class="badge">Also offering Astrology Consultations</span>
+          <p class="quote">"शुभाष्टमी शुभमस्तु सर्वदा — Right guidance brings clarity and confidence."</p>
+          <div class="card">
+            <h3 style="margin-top:0">Why learn with me?</h3>
